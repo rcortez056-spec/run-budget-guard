@@ -1,0 +1,8 @@
+{"tool": "web_search", "args": {"q": "pricing page"}, "tokens": 900, "cost_usd": 0.01, "t": 2}
+{"tool": "open_page", "args": {"url": "a"}, "tokens": 1500, "cost_usd": 0.02, "t": 5}
+{"tool": "web_search", "args": {"q": "pricing page"}, "tokens": 900, "cost_usd": 0.01, "t": 8}
+{"tool": "open_page", "args": {"url": "a"}, "tokens": 1500, "cost_usd": 0.02, "t": 11}
+{"tool": "web_search", "args": {"q": "pricing page"}, "tokens": 900, "cost_usd": 0.01, "t": 14}
+{"tool": "open_page", "args": {"url": "a"}, "tokens": 1500, "cost_usd": 0.02, "t": 17}
+{"tool": "web_search", "args": {"q": "pricing page"}, "tokens": 900, "cost_usd": 0.01, "t": 20}
+{"tool": "open_page", "args": {"url": "a"}, "tokens": 1500, "cost_usd": 0.02, "t": 23}
