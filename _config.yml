@@ -1,0 +1,4 @@
+title: run-budget-guard
+description: Hard limits and loop detection for AI agent runs. Caps tokens, cost, steps and time, with a plain stop report. Python, no dependencies.
+theme: jekyll-theme-minimal
+show_downloads: false
